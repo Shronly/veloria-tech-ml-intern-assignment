@@ -1,0 +1,68 @@
+match_date,team_1,team_2,venue,result,winner,top_scorer,top_score
+19/11/2023,India,Australia,Narendra Modi Stadium,Australia won by 6 wickets,Australia,Travis Head,137
+08/10/2023,India,Australia,MA Chidambaram Stadium,India won by 6 wickets,India,KL Rahul,97
+27/09/2023,India,Australia,Saurashtra Cricket Association Stadium,Australia won by 56 runs,Australia,Mitchell Marsh,96
+24/09/2023,India,Australia,Holkar Cricket Stadium,India won by 99 runs,India,Shreyas Iyer,105
+22/09/2023,India,Australia,Punjab Cricket Association IS Bindra Stadium,India won by 5 wickets,India,Shubman Gill,74
+22/03/2023,India,Australia,MA Chidambaram Stadium,Australia won by 21 runs,Australia,Virat Kohli,54
+19/03/2023,India,Australia,Dr YS Rajasekhara Reddy Cricket Stadium,Australia won by 10 wickets,Australia,Mitchell Marsh,66
+17/03/2023,India,Australia,Wankhede Stadium,India won by 5 wickets,India,Mitchell Marsh,81
+19/01/2020,India,Australia,M Chinnaswamy Stadium,India won by 7 wickets,India,Steve Smith,131
+17/01/2020,India,Australia,Saurashtra Cricket Association Stadium,India won by 36 runs,India,Steve Smith,98
+14/01/2020,India,Australia,Wankhede Stadium,Australia won by 10 wickets,Australia,David Warner,128
+13/03/2019,India,Australia,Arun Jaitley Stadium,Australia won by 35 runs,Australia,Usman Khawaja,100
+10/03/2019,India,Australia,Punjab Cricket Association IS Bindra Stadium,Australia won by 4 wickets,Australia,Shikhar Dhawan,143
+08/03/2019,India,Australia,JSCA International Stadium Complex,Australia won by 32 runs,Australia,Virat Kohli,123
+05/03/2019,India,Australia,Vidarbha Cricket Association Stadium,India won by 8 runs,India,Virat Kohli,116
+02/03/2019,India,Australia,Rajiv Gandhi International Stadium,India won by 6 wickets,India,Kedar Jadhav,81
+01/10/2017,India,Australia,Vidarbha Cricket Association Stadium,India won by 7 wickets,India,Rohit Sharma,125
+28/09/2017,India,Australia,M Chinnaswamy Stadium,Australia won by 21 runs,Australia,David Warner,124
+24/09/2017,India,Australia,Holkar Cricket Stadium,India won by 5 wickets,India,Aaron Finch,124
+21/09/2017,India,Australia,Eden Gardens,India won by 50 runs,India,Virat Kohli,92
+17/09/2017,India,Australia,MA Chidambaram Stadium,India won by 26 runs,India,Hardik Pandya,83
+02/11/2013,India,Australia,M Chinnaswamy Stadium,India won by 57 runs,India,Rohit Sharma,209
+30/10/2013,India,Australia,Vidarbha Cricket Association Stadium,India won by 6 wickets,India,George Bailey,156
+19/10/2013,India,Australia,Punjab Cricket Association IS Bindra Stadium,Australia won by 4 wickets,Australia,M S Dhoni,139
+16/10/2013,India,Australia,Sawai Mansingh Stadium,India won by 9 wickets,India,Rohit Sharma,141
+13/10/2013,India,Australia,Maharashtra Cricket Association Stadium,Australia won by 72 runs,Australia,George Bailey,85
+24/03/2011,India,Australia,Narendra Modi Stadium,India won by 5 wickets,India,Ricky Ponting,104
+20/10/2010,India,Australia,Dr YS Rajasekhara Reddy Cricket Stadium,India won by 5 wickets,India,Virat Kohli,118
+08/11/2009,India,Australia,Nehru Stadium (Guwahati),Australia won by 6 wickets,Australia,Ravindra Jadeja,57
+05/11/2009,India,Australia,Rajiv Gandhi International Stadium,Australia won by 3 runs,Australia,Sachin Tendulkar,175
+02/11/2009,India,Australia,Punjab Cricket Association IS Bindra Stadium,Australia won by 24 runs,Australia,Cameron White,62
+31/10/2009,India,Australia,Arun Jaitley Stadium,India won by 6 wickets,India,Michael Hussey,81
+28/10/2009,India,Australia,Vidarbha Cricket Association Stadium,India won by 99 runs,India,M S Dhoni,124
+25/10/2009,India,Australia,Reliance Stadium,Australia won by 4 runs,Australia,Ricky Ponting,74
+17/10/2007,India,Australia,Wankhede Stadium,India won by 2 wickets,India,Ricky Ponting,57
+14/10/2007,India,Australia,Vidarbha Cricket Association Ground,Australia won by 18 runs,Australia,Andrew Symonds,107
+11/10/2007,India,Australia,Reliance Stadium,Australia won by 9 wickets,Australia,Adam Gilchrist,79
+08/10/2007,India,Australia,Sector 16 Stadium,India won by 8 runs,India,Matthew Hayden,92
+05/10/2007,India,Australia,Rajiv Gandhi International Stadium,Australia won by 47 runs,Australia,Yuvraj Singh,121
+02/10/2007,India,Australia,Nehru Stadium (Kochi),Australia won by 84 runs,Australia,Andrew Symonds,87
+29/10/2006,India,Australia,Punjab Cricket Association IS Bindra Stadium,Australia won by 6 wickets,Australia,Damien Martyn,73
+18/11/2003,India,Australia,Eden Gardens,Australia won by 37 runs,Australia,Damien Martyn,61
+12/11/2003,India,Australia,M Chinnaswamy Stadium,Australia won by 61 runs,Australia,Adam Gilchrist,111
+01/11/2003,India,Australia,Wankhede Stadium,Australia won by 77 runs,Australia,Damien Martyn,100
+26/10/2003,India,Australia,Captain Roop Singh Stadium,India won by 37 runs,India,V V S Laxman,102
+06/04/2001,India,Australia,Nehru Stadium (Margao),Australia won by 4 wickets,Australia,V V S Laxman,101
+03/04/2001,India,Australia,Indira Priyadarshini Stadium,Australia won by 93 runs,Australia,Matthew Hayden,111
+31/03/2001,India,Australia,Nehru Stadium (Indore),India won by 118 runs,India,Sachin Tendulkar,139
+28/03/2001,India,Australia,Nehru Stadium (Pune),Australia won by 8 wickets,Australia,Mark Waugh,133
+25/03/2001,India,Australia,M Chinnaswamy Stadium,India won by 60 runs,India,Matthew Hayden,99
+14/04/1998,India,Australia,Arun Jaitley Stadium,Australia won by 4 wickets,Australia,Michael Bevan,75
+07/04/1998,India,Australia,Green Park,India won by 6 wickets,India,Sachin Tendulkar,100
+01/04/1998,India,Australia,Nehru Stadium (Kochi),India won by 41 runs,India,Ajay Jadeja,105
+03/11/1996,India,Australia,Punjab Cricket Association IS Bindra Stadium,India won by 5 runs,India,Mohammad Azharuddin,94
+21/10/1996,India,Australia,M Chinnaswamy Stadium,India won by 2 wickets,India,Mark Taylor,105
+27/02/1996,India,Australia,Wankhede Stadium,Australia won by 16 runs,Australia,Mark Waugh,126
+27/10/1989,India,Australia,M Chinnaswamy Stadium,India won by 3 wickets,India,Kris Srikkanth,58
+22/10/1987,India,Australia,Arun Jaitley Stadium,India won by 56 runs,India,Dillip Vengsarkar,63
+09/10/1987,India,Australia,MA Chidambaram Stadium,Australia won by 1 run,Australia,Geoff Marsh,110
+07/10/1986,India,Australia,Madhavrao Scindia Cricket Ground,Australia won by 7 wickets,Australia,Raman Lamba,102
+05/10/1986,India,Australia,Narendra Modi Stadium,India won by 52 runs,India,Ravi Shastri,53
+02/10/1986,India,Australia,Arun Jaitley Stadium,India won by 3 wickets,India,Raman Lamba,74
+09/09/1986,India,Australia,Sher-I-Kashmir Stadium,Australia won by 3 wickets,Australia,Allan Border,90
+07/09/1986,India,Australia,Sawai Mansingh Stadium,India won by 7 wickets,India,David Boon,111
+06/10/1984,India,Australia,Nehru Stadium (Indore),Australia won by 6 wickets,Australia,Ravi Shastri,102
+05/10/1984,India,Australia,Narendra Modi Stadium,Australia won by 7 wickets,Australia,Allan Border,62
+28/09/1984,India,Australia,Jawaharlal Nehru Stadium (Delhi),Australia won by 48 runs,Australia,Kepler Wessels,107
